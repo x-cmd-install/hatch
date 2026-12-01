@@ -26,7 +26,7 @@ Total: **61,115** lines of code across **413** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5 / 10**
+Overall score: **5.9 / 10**
 
 Lowest-scoring checks:
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,310 · **Forks**: 503 · **Open issues**: 1,098 · **Contributors**: 183
+- **Stars**: 7,318 · **Forks**: 505 · **Open issues**: 1,098 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 801 · **Open PRs**: 121 · **Closed issues**: 749 · **Open issues**: 349 · **Commits**: 1135
+- **Releases**: 155 · **Merged PRs**: 801 · **Open PRs**: 123 · **Closed issues**: 749 · **Open issues**: 349 · **Commits**: 1135
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 18 | 0 | 7 | 1 |
-| last60d | 2026-10-01 | 2 | 8 | 32 | 0 | 12 | 10 |
-| 90d | 2026-09-01 | 5 | 20 | 38 | 9 | 15 | 24 |
-| last180d | 2026-06-03 | 9 | 48 | 71 | 22 | 23 | 56 |
-| 360d | 2025-12-05 | 16 | 103 | 91 | 65 | 42 | 109 |
-| last720d | 2024-12-10 | 25 | 141 | 104 | 133 | 156 | 146 |
+| 30d | 2026-11-01 | 0 | 1 | 20 | 0 | 7 | 1 |
+| last60d | 2026-10-02 | 2 | 8 | 34 | 0 | 11 | 10 |
+| 90d | 2026-09-02 | 5 | 19 | 40 | 8 | 15 | 24 |
+| last180d | 2026-06-04 | 9 | 48 | 72 | 22 | 23 | 56 |
+| 360d | 2025-12-06 | 16 | 102 | 93 | 65 | 42 | 109 |
+| last720d | 2024-12-11 | 25 | 140 | 106 | 133 | 155 | 146 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for hatch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:15:45Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:36:43Z._
