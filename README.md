@@ -14,11 +14,11 @@ x install hatch
 
 ## Code insight
 
-Total: **61,115** lines of code across **413** files in the top 5 languages.
+Total: **61,181** lines of code across **413** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 59,567 | 707 | 14,851 | 402 |
+| Python | 59,633 | 710 | 14,878 | 402 |
 | Toml | 1,029 | 10 | 49 | 7 |
 | Yaml | 323 | 13 | 8 | 2 |
 | Svg | 76 | 0 | 0 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `hatch-v1.18.2` (2026-10-28)
-- **Last commit**: 2026-11-08
+- **Last commit**: 2026-12-11
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 7,418 · **Forks**: 512 · **Open issues**: 1,098 · **Contributors**: 183
+- **Stars**: 7,401 · **Forks**: 516 · **Open issues**: 1,098 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 802 · **Open PRs**: 127 · **Closed issues**: 750 · **Open issues**: 348 · **Commits**: 1135
+- **Releases**: 155 · **Merged PRs**: 803 · **Open PRs**: 126 · **Closed issues**: 751 · **Open issues**: 347 · **Commits**: 1136
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 1 | 16 | 0 | 5 | 0 |
-| last60d | 2026-10-12 | 2 | 8 | 30 | 0 | 11 | 9 |
-| 90d | 2026-09-12 | 5 | 20 | 43 | 6 | 15 | 21 |
-| last180d | 2026-06-14 | 9 | 47 | 75 | 20 | 22 | 53 |
-| 360d | 2025-12-16 | 15 | 98 | 97 | 61 | 36 | 107 |
-| last720d | 2024-12-21 | 23 | 139 | 108 | 131 | 149 | 142 |
+| 30d | 2026-11-12 | 0 | 2 | 14 | 1 | 4 | 1 |
+| last60d | 2026-10-13 | 2 | 8 | 28 | 1 | 10 | 10 |
+| 90d | 2026-09-13 | 5 | 21 | 42 | 7 | 13 | 22 |
+| last180d | 2026-06-15 | 9 | 48 | 74 | 21 | 21 | 54 |
+| 360d | 2025-12-17 | 15 | 99 | 96 | 62 | 35 | 108 |
+| last720d | 2024-12-22 | 23 | 140 | 107 | 132 | 148 | 143 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for hatch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:49:51Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:06:06Z._
