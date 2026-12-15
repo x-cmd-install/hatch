@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `hatch-v1.18.2` (2026-10-28)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-15
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 7,416 · **Forks**: 517 · **Open issues**: 1,098 · **Contributors**: 183
+- **Stars**: 7,345 · **Forks**: 519 · **Open issues**: 1,099 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 803 · **Open PRs**: 123 · **Closed issues**: 751 · **Open issues**: 347 · **Commits**: 1136
+- **Releases**: 155 · **Merged PRs**: 804 · **Open PRs**: 123 · **Closed issues**: 751 · **Open issues**: 348 · **Commits**: 1137
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 2 | 14 | 1 | 4 | 1 |
-| last60d | 2026-10-15 | 2 | 8 | 28 | 1 | 10 | 10 |
-| 90d | 2026-09-15 | 5 | 21 | 42 | 6 | 13 | 11 |
-| last180d | 2026-06-17 | 9 | 48 | 71 | 20 | 20 | 53 |
-| 360d | 2025-12-19 | 15 | 98 | 93 | 61 | 35 | 108 |
-| last720d | 2024-12-24 | 23 | 140 | 104 | 131 | 147 | 143 |
+| 30d | 2026-11-15 | 0 | 2 | 15 | 1 | 5 | 2 |
+| last60d | 2026-10-16 | 2 | 8 | 27 | 1 | 11 | 11 |
+| 90d | 2026-09-16 | 5 | 16 | 42 | 4 | 14 | 12 |
+| last180d | 2026-06-18 | 9 | 49 | 71 | 20 | 21 | 54 |
+| 360d | 2025-12-20 | 15 | 99 | 93 | 61 | 36 | 109 |
+| last720d | 2024-12-25 | 23 | 141 | 103 | 131 | 148 | 144 |
 
 ## Release assets
 
@@ -87,20 +87,6 @@ Lowest-scoring checks:
 | [hatch-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pypa/hatch/releases/download/hatch-v1.18.2/hatch-x86_64-unknown-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/x64/glibc` |
 | [hatch-x86_64-unknown-linux-musl.tar.gz](https://github.com/pypa/hatch/releases/download/hatch-v1.18.2/hatch-x86_64-unknown-linux-musl.tar.gz) | 1.9 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **58** distros on [repology.org](https://repology.org/project/hatch). **17** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.18.2` | ✅ latest |
-| Homebrew | `1.18.2` | ✅ latest |
-| Fedora rawhide | `1.18.2` | ✅ latest |
-| Nix unstable | `1.16.5` | ⚠️ outdated |
-| Void | `1.17.0` | ⚠️ outdated |
-| Alpine edge | `1.16.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.18.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for hatch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hatch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +96,4 @@ Install metadata for hatch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:00:57Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:55:41Z._
