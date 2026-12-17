@@ -1,49 +1,12 @@
-- repo: epel_10
+- repo: nix_stable_25_05
   srcname: hatch
-  binnames:
-    - hatch
   visiblename: hatch
-  version: 1.15.1
-  origversion: 1.15.1-8.el10_3
-  status: outdated
-  summary: A modern project, package, and virtual env manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: hatch
-  binnames:
-    - hatch
-  visiblename: hatch
-  version: 1.9.4
-  origversion: 1.9.4-1.fc40
-  status: legacy
-  summary: A modern project, package, and virtual env manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: gnuguix
-  srcname: hatch
-  binname: hatch
-  visiblename: hatch
-  version: 1.16.4
+  version: 1.14.1
   origversion: null
   status: outdated
-  summary: Python project management
-- repo: alpine_edge
-  subrepo: testing
-  srcname: hatch
-  binname: hatch-pyc
-  visiblename: hatch-pyc
-  version: 1.16.3
-  origversion: 1.16.3-r1
-  status: outdated
-  summary: Precompiled Python bytecode for hatch
+  summary: Modern, extensible Python project manager
   maintainers:
-    - wenhepingalpine@sohu.com
+    - onny@project-insanity.org
   licenses:
     - MIT
 - repo: alpine_edge
@@ -55,6 +18,19 @@
   origversion: 1.16.3-r1
   status: outdated
   summary: Modern, extensible Python project management
+  maintainers:
+    - wenhepingalpine@sohu.com
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: testing
+  srcname: hatch
+  binname: hatch-pyc
+  visiblename: hatch-pyc
+  version: 1.16.3
+  origversion: 1.16.3-r1
+  status: outdated
+  summary: Precompiled Python bytecode for hatch
   maintainers:
     - wenhepingalpine@sohu.com
   licenses:
@@ -106,6 +82,33 @@
     - MIT
   categories:
     - Unspecified
+- repo: epel_10
+  srcname: hatch
+  binnames:
+    - hatch
+  visiblename: hatch
+  version: 1.15.1
+  origversion: 1.15.1-8.el10_3
+  status: outdated
+  summary: A modern project, package, and virtual env manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: hatch
+  binnames:
+    - hatch
+  visiblename: hatch
+  version: 1.9.4
+  origversion: 1.9.4-1.fc40
+  status: legacy
+  summary: A modern project, package, and virtual env manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: hatch
@@ -149,20 +152,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: hatch
-  binnames:
-    - hatch
-  visiblename: hatch
-  version: 1.14.0
-  origversion: 1.14.0-2.fc42
-  status: legacy
-  summary: A modern project, package, and virtual env manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: updates
   srcname: hatch
   binnames:
@@ -171,6 +160,20 @@
   version: 1.15.1
   origversion: 1.15.1-1.fc42
   status: outdated
+  summary: A modern project, package, and virtual env manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: hatch
+  binnames:
+    - hatch
+  visiblename: hatch
+  version: 1.14.0
+  origversion: 1.14.0-2.fc42
+  status: legacy
   summary: A modern project, package, and virtual env manager
   licenses:
     - MIT
@@ -286,6 +289,14 @@
     - sunpoet@freebsd.org
   categories:
     - devel
+- repo: gnuguix
+  srcname: hatch
+  binname: hatch
+  visiblename: hatch
+  version: 1.16.4
+  origversion: null
+  status: outdated
+  summary: Python project management
 - repo: homebrew
   srcname: hatch
   visiblename: hatch
@@ -338,6 +349,21 @@
     - python
 - repo: macports
   srcname: python/py-hatch
+  binname: py313-hatch
+  visiblename: py313-hatch
+  version: 1.18.2
+  origversion: null
+  status: newest
+  summary: Hatch is a modern, extensible Python project manager.
+  maintainers:
+    - mps@macports
+    - schamschula@github
+  licenses:
+    - MIT
+  categories:
+    - python
+- repo: macports
+  srcname: python/py-hatch
   binname: py311-hatch
   visiblename: py311-hatch
   version: 1.18.2
@@ -355,21 +381,6 @@
   srcname: python/py-hatch
   binname: py312-hatch
   visiblename: py312-hatch
-  version: 1.18.2
-  origversion: null
-  status: newest
-  summary: Hatch is a modern, extensible Python project manager.
-  maintainers:
-    - mps@macports
-    - schamschula@github
-  licenses:
-    - MIT
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-hatch
-  binname: py313-hatch
-  visiblename: py313-hatch
   version: 1.18.2
   origversion: null
   status: newest
@@ -451,17 +462,6 @@
     - onny@project-insanity.org
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: hatch
-  visiblename: hatch
-  version: 1.14.1
-  origversion: null
-  status: outdated
-  summary: Modern, extensible Python project manager
-  maintainers:
-    - onny@project-insanity.org
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: hatch
   visiblename: hatch
@@ -474,7 +474,7 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
-  srcname: python314Packages.hatch
+  srcname: python313Packages.hatch
   visiblename: hatch
   version: 1.16.5
   origversion: null
@@ -485,7 +485,7 @@
   licenses:
     - MIT
   categories:
-    - python314Packages
+    - python313Packages
 - repo: nix_stable_26_05
   srcname: hatch
   visiblename: hatch
@@ -498,7 +498,7 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
-  srcname: python313Packages.hatch
+  srcname: python314Packages.hatch
   visiblename: hatch
   version: 1.16.5
   origversion: null
@@ -509,31 +509,7 @@
   licenses:
     - MIT
   categories:
-    - python313Packages
-- repo: nix_stable_26_11
-  srcname: python313Packages.hatch
-  visiblename: hatch
-  version: 1.16.5
-  origversion: null
-  status: outdated
-  summary: Modern, extensible Python project manager
-  maintainers:
-    - onny@project-insanity.org
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_stable_26_11
-  srcname: hatch
-  visiblename: hatch
-  version: 1.16.5
-  origversion: null
-  status: outdated
-  summary: Modern, extensible Python project manager
-  maintainers:
-    - onny@project-insanity.org
-  licenses:
-    - MIT
+    - python314Packages
 - repo: nix_stable_26_11
   srcname: python314Packages.hatch
   visiblename: hatch
@@ -547,20 +523,7 @@
     - MIT
   categories:
     - python314Packages
-- repo: nix_unstable
-  srcname: python314Packages.hatch
-  visiblename: hatch
-  version: 1.16.5
-  origversion: null
-  status: outdated
-  summary: Modern, extensible Python project manager
-  maintainers:
-    - onny@project-insanity.org
-  licenses:
-    - MIT
-  categories:
-    - python314Packages
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: hatch
   visiblename: hatch
   version: 1.16.5
@@ -571,6 +534,19 @@
     - onny@project-insanity.org
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: python313Packages.hatch
+  visiblename: hatch
+  version: 1.16.5
+  origversion: null
+  status: outdated
+  summary: Modern, extensible Python project manager
+  maintainers:
+    - onny@project-insanity.org
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
 - repo: nix_unstable
   srcname: python313Packages.hatch
   visiblename: hatch
@@ -584,6 +560,30 @@
     - MIT
   categories:
     - python313Packages
+- repo: nix_unstable
+  srcname: hatch
+  visiblename: hatch
+  version: 1.16.5
+  origversion: null
+  status: outdated
+  summary: Modern, extensible Python project manager
+  maintainers:
+    - onny@project-insanity.org
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: python314Packages.hatch
+  visiblename: hatch
+  version: 1.16.5
+  origversion: null
+  status: outdated
+  summary: Modern, extensible Python project manager
+  maintainers:
+    - onny@project-insanity.org
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
 - repo: openeuler_24_03_lts
   srcname: python-hatch
   binnames:
@@ -684,7 +684,7 @@
     - python313-hatch
   visiblename: python-hatch
   version: 1.18.0
-  origversion: 1.18.0-1.1
+  origversion: 1.18.0-1.2
   status: outdated
   summary: Modern, extensible Python project management
   licenses:
