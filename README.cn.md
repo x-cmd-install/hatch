@@ -48,22 +48,22 @@ x install hatch
 
 ## 流行度
 
-- **Star**: 7,345 · **Fork**: 524 · **开放 issue**: 1,099 · **贡献者**: 183
+- **Star**: 7,345 · **Fork**: 527 · **开放 issue**: 1,102 · **贡献者**: 183
 
 ## 累计统计
 
-- **发布数**: 155 · **已合并 PR**: 804 · **开放 PR**: 127 · **已关闭 issue**: 751 · **开放 issue**: 348 · **提交数**: 1137
+- **发布数**: 155 · **已合并 PR**: 804 · **开放 PR**: 129 · **已关闭 issue**: 751 · **开放 issue**: 351 · **提交数**: 1137
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 18 | 1 | 5 | 2 |
-| last60d | 2026-10-18 | 2 | 7 | 30 | 1 | 10 | 11 |
-| 90d | 2026-09-18 | 3 | 14 | 46 | 2 | 14 | 12 |
-| last180d | 2026-06-20 | 9 | 49 | 74 | 19 | 20 | 54 |
-| 360d | 2025-12-22 | 15 | 99 | 97 | 61 | 36 | 109 |
-| last720d | 2024-12-27 | 23 | 141 | 106 | 131 | 148 | 144 |
+| 30d | 2026-11-18 | 0 | 2 | 20 | 1 | 8 | 2 |
+| last60d | 2026-10-19 | 2 | 7 | 33 | 1 | 13 | 11 |
+| 90d | 2026-09-19 | 3 | 13 | 47 | 2 | 17 | 12 |
+| last180d | 2026-06-21 | 9 | 49 | 76 | 19 | 23 | 54 |
+| 360d | 2025-12-23 | 15 | 99 | 99 | 61 | 39 | 109 |
+| last720d | 2024-12-28 | 23 | 141 | 108 | 131 | 150 | 144 |
 
 ## Release 资产
 
@@ -87,20 +87,6 @@ x install hatch
 | [hatch-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pypa/hatch/releases/download/hatch-v1.18.2/hatch-x86_64-unknown-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/x64/glibc` |
 | [hatch-x86_64-unknown-linux-musl.tar.gz](https://github.com/pypa/hatch/releases/download/hatch-v1.18.2/hatch-x86_64-unknown-linux-musl.tar.gz) | 1.9 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/hatch) 上共有 **58** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**33** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.18.2` | ✅ latest |
-| Homebrew | `1.18.2` | ✅ latest |
-| Fedora rawhide | `1.18.2` | ✅ latest |
-| Nix unstable | `1.16.5` | ⚠️ outdated |
-| Void | `1.17.0` | ⚠️ outdated |
-| Alpine edge | `1.16.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.18.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 hatch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hatch` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -110,4 +96,4 @@ hatch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T06:46:49Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T06:07:13Z._
