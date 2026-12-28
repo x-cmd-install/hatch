@@ -38,22 +38,22 @@ Total: **61,219** lines of code across **413** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,351 · **Forks**: 537 · **Open issues**: 1,103 · **Contributors**: 183
+- **Stars**: 7,352 · **Forks**: 540 · **Open issues**: 1,103 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 805 · **Open PRs**: 136 · **Closed issues**: 754 · **Open issues**: 349 · **Commits**: 1138
+- **Releases**: 155 · **Merged PRs**: 805 · **Open PRs**: 139 · **Closed issues**: 754 · **Open issues**: 349 · **Commits**: 1138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 25 | 2 | 3 | 3 |
-| last60d | 2026-10-28 | 2 | 3 | 40 | 3 | 11 | 4 |
-| 90d | 2026-09-28 | 2 | 12 | 52 | 4 | 14 | 13 |
-| last180d | 2026-06-30 | 9 | 44 | 81 | 22 | 21 | 51 |
-| 360d | 2026-01-01 | 15 | 99 | 105 | 63 | 36 | 109 |
-| last720d | 2025-01-06 | 23 | 142 | 115 | 134 | 145 | 145 |
+| 30d | 2026-11-28 | 0 | 1 | 28 | 2 | 3 | 3 |
+| last60d | 2026-10-29 | 0 | 3 | 43 | 3 | 10 | 4 |
+| 90d | 2026-09-29 | 2 | 12 | 54 | 4 | 14 | 13 |
+| last180d | 2026-07-01 | 9 | 44 | 84 | 22 | 21 | 50 |
+| 360d | 2026-01-02 | 15 | 99 | 108 | 63 | 36 | 107 |
+| last720d | 2025-01-07 | 23 | 142 | 118 | 134 | 144 | 145 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for hatch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:07:59Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:08Z._
