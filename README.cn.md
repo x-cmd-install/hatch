@@ -24,6 +24,16 @@ x install hatch
 | Svg | 76 | 0 | 0 | 1 |
 | Bitbake | 41 | 1 | 9 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.9 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (3/10) — Found 11/30 approved changesets -- score normalized to 3
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/pypa/hatch>
@@ -38,22 +48,22 @@ x install hatch
 
 ## 流行度
 
-- **Star**: 7,352 · **Fork**: 540 · **开放 issue**: 1,103 · **贡献者**: 183
+- **Star**: 7,352 · **Fork**: 543 · **开放 issue**: 1,103 · **贡献者**: 183
 
 ## 累计统计
 
-- **发布数**: 155 · **已合并 PR**: 805 · **开放 PR**: 139 · **已关闭 issue**: 754 · **开放 issue**: 349 · **提交数**: 1138
+- **发布数**: 155 · **已合并 PR**: 805 · **开放 PR**: 142 · **已关闭 issue**: 754 · **开放 issue**: 349 · **提交数**: 1138
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 28 | 2 | 3 | 3 |
-| last60d | 2026-10-29 | 0 | 3 | 43 | 3 | 10 | 4 |
-| 90d | 2026-09-29 | 2 | 12 | 54 | 4 | 14 | 13 |
-| last180d | 2026-07-01 | 9 | 44 | 84 | 22 | 21 | 50 |
-| 360d | 2026-01-02 | 15 | 99 | 108 | 63 | 36 | 107 |
-| last720d | 2025-01-07 | 23 | 142 | 118 | 134 | 144 | 145 |
+| 30d | 2026-11-29 | 0 | 1 | 31 | 2 | 3 | 3 |
+| last60d | 2026-10-30 | 0 | 3 | 46 | 3 | 10 | 4 |
+| 90d | 2026-09-30 | 2 | 12 | 57 | 3 | 14 | 13 |
+| last180d | 2026-07-02 | 9 | 43 | 87 | 22 | 21 | 50 |
+| 360d | 2026-01-03 | 15 | 99 | 111 | 63 | 36 | 107 |
+| last720d | 2025-01-08 | 23 | 142 | 121 | 134 | 143 | 145 |
 
 ## Release 资产
 
@@ -86,4 +96,4 @@ hatch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:03:08Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:28:34Z._

@@ -24,6 +24,16 @@ Total: **61,219** lines of code across **413** files in the top 5 languages.
 | Svg | 76 | 0 | 0 | 1 |
 | Bitbake | 41 | 1 | 9 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.9 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 11/30 approved changesets -- score normalized to 3
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/pypa/hatch>
@@ -38,22 +48,22 @@ Total: **61,219** lines of code across **413** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,352 · **Forks**: 540 · **Open issues**: 1,103 · **Contributors**: 183
+- **Stars**: 7,352 · **Forks**: 543 · **Open issues**: 1,103 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 805 · **Open PRs**: 139 · **Closed issues**: 754 · **Open issues**: 349 · **Commits**: 1138
+- **Releases**: 155 · **Merged PRs**: 805 · **Open PRs**: 142 · **Closed issues**: 754 · **Open issues**: 349 · **Commits**: 1138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 28 | 2 | 3 | 3 |
-| last60d | 2026-10-29 | 0 | 3 | 43 | 3 | 10 | 4 |
-| 90d | 2026-09-29 | 2 | 12 | 54 | 4 | 14 | 13 |
-| last180d | 2026-07-01 | 9 | 44 | 84 | 22 | 21 | 50 |
-| 360d | 2026-01-02 | 15 | 99 | 108 | 63 | 36 | 107 |
-| last720d | 2025-01-07 | 23 | 142 | 118 | 134 | 144 | 145 |
+| 30d | 2026-11-29 | 0 | 1 | 31 | 2 | 3 | 3 |
+| last60d | 2026-10-30 | 0 | 3 | 46 | 3 | 10 | 4 |
+| 90d | 2026-09-30 | 2 | 12 | 57 | 3 | 14 | 13 |
+| last180d | 2026-07-02 | 9 | 43 | 87 | 22 | 21 | 50 |
+| 360d | 2026-01-03 | 15 | 99 | 111 | 63 | 36 | 107 |
+| last720d | 2025-01-08 | 23 | 142 | 121 | 134 | 143 | 145 |
 
 ## Release assets
 
@@ -86,4 +96,4 @@ Install metadata for hatch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:08Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:33Z._
