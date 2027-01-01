@@ -26,11 +26,11 @@ Total: **61,219** lines of code across **413** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.9 / 10**
+Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 11/30 approved changesets -- score normalized to 3
+- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,353 · **Forks**: 543 · **Open issues**: 1,103 · **Contributors**: 183
+- **Stars**: 7,353 · **Forks**: 548 · **Open issues**: 1,103 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 805 · **Open PRs**: 141 · **Closed issues**: 754 · **Open issues**: 349 · **Commits**: 1138
+- **Releases**: 155 · **Merged PRs**: 805 · **Open PRs**: 146 · **Closed issues**: 754 · **Open issues**: 349 · **Commits**: 1138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 30 | 2 | 3 | 3 |
-| last60d | 2026-11-01 | 0 | 3 | 46 | 3 | 9 | 4 |
-| 90d | 2026-10-02 | 2 | 12 | 57 | 3 | 13 | 13 |
-| last180d | 2026-07-04 | 9 | 43 | 86 | 22 | 21 | 50 |
-| 360d | 2026-01-05 | 15 | 99 | 110 | 63 | 36 | 107 |
-| last720d | 2025-01-10 | 23 | 141 | 120 | 133 | 142 | 145 |
+| 30d | 2026-12-02 | 0 | 0 | 35 | 2 | 3 | 3 |
+| last60d | 2026-11-02 | 0 | 2 | 51 | 3 | 9 | 4 |
+| 90d | 2026-10-03 | 2 | 12 | 61 | 3 | 13 | 13 |
+| last180d | 2026-07-05 | 9 | 43 | 91 | 22 | 21 | 50 |
+| 360d | 2026-01-06 | 15 | 99 | 115 | 63 | 36 | 107 |
+| last720d | 2025-01-11 | 23 | 141 | 125 | 133 | 142 | 145 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for hatch lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:44Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:20:45Z._
